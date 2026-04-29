@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="190" viewBox="0 0 720 190" role="img" aria-labelledby="title desc">
+  <title id="title">Perlara 3.0 wordmark</title>
+  <desc id="desc">Pearl mark with Perlara 3.0 wordmark for rare metabolic medicines.</desc>
+  <defs>
+    <linearGradient id="pearl" x1="8" y1="8" x2="144" y2="144" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffaf2"/>
+      <stop offset="0.38" stop-color="#f5ead5"/>
+      <stop offset="0.68" stop-color="#87beb6"/>
+      <stop offset="1" stop-color="#d85f45"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="190" fill="none"/>
+  <circle cx="86" cy="94" r="66" fill="url(#pearl)" stroke="#17232b" stroke-opacity="0.16" stroke-width="2"/>
+  <circle cx="62" cy="70" r="15" fill="#fff" opacity="0.92"/>
+  <path d="M84 32c34 0 62 28 62 62s-28 62-62 62c-25 0-46-15-56-36 12 17 32 28 55 28 37 0 66-30 66-66 0-18-7-34-18-46 9 11 15 25 15 41 0 35-28 63-62 63s-62-28-62-63c0-11 3-22 8-31 11-9 30-14 54-14Z" fill="#fff" opacity="0.26"/>
+  <text x="176" y="96" fill="#17232b" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="0">Perlara</text>
+  <text x="178" y="132" fill="#107f79" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="4">3.0 RARE METABOLIC MEDICINES</text>
+</svg>

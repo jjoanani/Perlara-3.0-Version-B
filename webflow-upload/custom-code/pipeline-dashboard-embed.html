@@ -1,0 +1,47 @@
+<div class="perlara-dashboard-shell">
+  <iframe
+    class="perlara-dashboard-frame"
+    title="Perlara public pipeline dashboard"
+    src="https://www.perlara.com/perlara-public-dashboard"
+    loading="lazy"
+  ></iframe>
+  <p class="perlara-dashboard-fallback">
+    <a href="https://www.perlara.com/perlara-public-dashboard">Open the live Perlara public dashboard</a>
+  </p>
+</div>
+
+<style>
+  .perlara-dashboard-shell {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid rgba(23, 35, 43, 0.14);
+    border-radius: 8px;
+    background: #fffaf2;
+    box-shadow: 0 22px 70px rgba(23, 35, 43, 0.16);
+  }
+
+  .perlara-dashboard-frame {
+    display: block;
+    width: 100%;
+    min-height: 820px;
+    border: 0;
+    background: #ffffff;
+  }
+
+  .perlara-dashboard-fallback {
+    margin: 0;
+    padding: 18px 22px;
+    border-top: 1px solid rgba(23, 35, 43, 0.14);
+    font: 700 16px/1.4 Inter, Arial, sans-serif;
+  }
+
+  .perlara-dashboard-fallback a {
+    color: #075d5b;
+  }
+
+  @media (max-width: 720px) {
+    .perlara-dashboard-frame {
+      min-height: 660px;
+    }
+  }
+</style>
